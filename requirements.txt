@@ -1,0 +1,14 @@
+# tested versions (Python 3.10–3.13)
+langgraph==1.2.19
+langchain-core>=0.3
+pandas>=2.1
+numpy>=1.26
+geopandas==1.2.0
+shapely>=2.0
+rapidfuzz>=3.6
+streamlit==1.66.1
+pydeck>=0.9
+openai>=1.40          # client for the on-prem OpenAI-compatible LLM server (vLLM / Ollama)
+pytest>=8
+# production only:
+# impyla>=0.19        # Impala on CDP (Kerberos)
